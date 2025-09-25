@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+  <course>Web Services</course>
+  <semester>2025-1</semester>
+  <students>
+    <student id="1"><name>Ana</name></student>
+    <student id="2"><name>Ben</name></student>
+  </students>
+</catalog>
